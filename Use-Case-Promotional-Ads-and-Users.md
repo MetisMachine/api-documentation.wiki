@@ -5,7 +5,7 @@ With provided themed lists, a list of primary influencers on Instagram related t
 
 If there was a trendy clothing company, ClothingCo, with intentions of promoting their product through ad placements or Instagram influencers, a list popular Instagrammers that would be likely to promote ClothingCo's products would be provided.
 
-### Querying for the top Users in our Data 
+### Querying for the Top Users in our Data 
 
 Below, is an example query that could search for the information requested based on a given theme. In this example, the information being acquired is the top 10 influencers on Instagram for the trendy clothing company. 
 
